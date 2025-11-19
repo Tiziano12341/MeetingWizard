@@ -7,10 +7,24 @@
 <link rel="stylesheet" href="/css/style.css">
 
 <body>
-<div id="rootID">
+
+<div id="main">
+
+    <div id="header" style="background-color: aquamarine">
+        Hier ist ein Header
+    </div>
+
+    <div id="content">
+        <div th:replace="fragments/menu-template :: menu"></div>
+        <div id="content-area"></div>
+    </div>
+
+    <div id="footer" style="background-color: beige"></div>
+
 </div>
 
 <script th:src="@{/dist/bundle.js}"></script>
 </body>
+
 
 </html>

@@ -6,15 +6,15 @@ module.exports = (env, argv) => {
     const isDev = argv.mode === 'development';
 
     return {
-        mode: argv.mode,        // "development" or "production"
-        devtool: isDev ? 'eval' : 'source-map',
+        mode: argv.mode,
+        devtool: isDev ? 'eval-source-map' : 'source-map',
 
         entry: './src/main/frontend/index.jsx',
 
         output: {
             path: path.resolve(__dirname, 'src/main/resources/static/dist'),
             filename: 'bundle.js',
-            publicPath: '/', // required for dev-server routing
+            publicPath: '/',
         },
 
         devServer: {
@@ -52,8 +52,10 @@ module.exports = (env, argv) => {
         },
 
         plugins: [
-            new webpack.HotModuleReplacementPlugin()
+            new webpack.HotModuleReplacementPlugin(),
+            new webpack.DefinePlugin({
+                'process.env.NODE_ENV': JSON.stringify(isDev ? 'development' : 'production')
+            })
         ]
     };
 };
-

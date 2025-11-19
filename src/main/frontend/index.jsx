@@ -1,11 +1,8 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
-import App from './App';
+import { createRoot } from 'react-dom/client';
+import ContentArea from "./ContentArea";
 
-const rootBezeichner = document.getElementById('rootID');
+const rootElement = document.getElementById('content-area');
 
-const render = () => {
-    ReactDOM.render(<App />, rootBezeichner);
-};
-render();
-
+const root = createRoot(rootElement);
+root.render(<ContentArea />);

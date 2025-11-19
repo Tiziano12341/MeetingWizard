@@ -19,5 +19,10 @@ public class HomeController {
         return new ModelAndView("index");
     }
 
+    @GetMapping("/createUserPage")
+    public ModelAndView createUserPage() {
+        return new ModelAndView("createUserContentArea");
+    }
+
     //EMployeeservice wenn 2 eingibst kommt 2 raus
 }
