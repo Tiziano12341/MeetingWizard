@@ -1,6 +1,7 @@
 import React, {useState} from 'react';
+import CreateUserFormular from "./CreateUserFormular";
 
-export default function  ContentArea() {
+export default function  Menu() {
     const [page, setPage] = useState('home');
 
     window.appNavigate = (p) => setPage(p);
@@ -10,7 +11,7 @@ export default function  ContentArea() {
             {page === 'start' && <Start />}
             {page === 'meetings' && <Meetings />}
             {page === 'create-meetings' && <CreateMeetings />}
-            {page === 'create-user' && <CreateUser />}
+            {page === 'create-user' && <CreateUserFormular />}
         </>
     );
 }

@@ -29,11 +29,39 @@
 
 #meeting-content {
     grid-area: meeting-content;
+    background-color: blue;
+    color: rgb(239, 242, 247);
+    text-align: center;
+}
+#group-area input {
+  width: 100px;
+}
+
+#group-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+#name-group {
+    display: flex;
+    flex-direction: column;
+}
+
+#age-group {
+    display: flex;
+    flex-direction: column;
+}
+
+#job-group {
+    display: flex;
+    flex-direction: column;
 }
 
 #footer {
     grid-area: footer;
 }
+
 nav {
     background-color: rgb(218, 215, 240);
     padding-top: 10%;
