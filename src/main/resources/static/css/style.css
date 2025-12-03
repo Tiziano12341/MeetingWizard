@@ -3,15 +3,10 @@ body {
     background-color: rgba(76, 175, 80, 0.15);
 }
 
-#tier-form {
-    width: 320px;
-    position: relative;
-}
-
 .form-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 12px;
+    gap: 20px;
 }
 
 .form-field {
@@ -19,11 +14,6 @@ body {
     flex-direction: column;
 }
 
-input {
-    padding: 6px;
-}
-
 .submit-btn {
-    margin-top: 16px;
-    float: right;
+    margin-top: 20px;
 }
