@@ -1,8 +1,6 @@
 
 body {
     background-color: rgba(76, 175, 80, 0.15);
-    margin: 0;
-    height: 100vh;
 }
 
 #tier-form {
@@ -21,10 +19,6 @@ body {
     flex-direction: column;
 }
 
-label {
-    margin-bottom: 4px;
-}
-
 input {
     padding: 6px;
 }
@@ -32,5 +26,4 @@ input {
 .submit-btn {
     margin-top: 16px;
     float: right;
-    padding: 8px 14px;
 }
