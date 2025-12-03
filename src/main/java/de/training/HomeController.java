@@ -1,28 +1,24 @@
 package de.training;
 
-import org.springframework.beans.factory.annotation.Qualifier;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.servlet.ModelAndView;
 
+@Slf4j
 @Controller
 public class HomeController {
 
-    private final EmployeeService employee;
-
-    public HomeController(@Qualifier("employeeService") EmployeeService employee){
-        this.employee = employee;
+    public HomeController() {
     }
 
     @GetMapping("/")
     public ModelAndView index() {
         return new ModelAndView("index");
     }
-
-    @GetMapping("/createUserPage")
-    public ModelAndView createUserPage() {
-        return new ModelAndView("createUserContentArea");
-    }
-
-    //EMployeeservice wenn 2 eingibst kommt 2 raus
 }
+
+
+
+
+
