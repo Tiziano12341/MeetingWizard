@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html xmlns:th="http://www.thymeleaf.org">
 <head>
     <title>Testseite</title>
     <link rel="stylesheet" href="/css/style.css">
@@ -8,35 +8,33 @@
 
 <h2>Tierarztpraxis</h2>
 
-<form id="tierEntity-form" action="/saveTier" method="post">
+<form th:action="@{/saveTier}" th:object="${tierDto}" method="post">
+
     <div class="form-grid">
 
         <div class="form-field">
             <label for="tiername">Tiername</label>
-            <input id="tiername" name="tiername">
+            <input th:field="*{tiername}" id="tiername">
         </div>
 
         <div class="form-field">
             <label for="tieralter">Tieralter</label>
-            <input id="tieralter" name="tieralter">
+            <input th:field="*{tieralter}" id="tieralter" type="number">
         </div>
 
         <div class="form-field">
             <label for="rasse">Rasse</label>
-            <input id="rasse" name="rasse">
+            <input th:field="*{rasse}" id="rasse">
         </div>
 
         <div class="form-field">
             <label for="krankheit">Krankheit</label>
-            <input id="krankheit" name="krankheit">
+            <input th:field="*{krankheit}" id="krankheit">
         </div>
 
     </div>
 
     <button type="submit" class="submit-btn">Speichern</button>
-    <!-- Wenn man auf Submit-Button klickt, sendet  Browser eine POST-Anfrage an die URL /saveTier
-         Der Controller hat die Methode saveTier(), die genau diese URL verarbeitet ... @PostMapping("/saveTier")
-    -->
 
 </form>
 
