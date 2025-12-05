@@ -8,7 +8,7 @@
 
 <h2>Tierarztpraxis</h2>
 
-<form id="tier-form">
+<form id="tierEntity-form" action="/saveTier" method="post">
     <div class="form-grid">
 
         <div class="form-field">
@@ -34,6 +34,10 @@
     </div>
 
     <button type="submit" class="submit-btn">Speichern</button>
+    <!-- Wenn man auf Submit-Button klickt, sendet  Browser eine POST-Anfrage an die URL /saveTier
+         Der Controller hat die Methode saveTier(), die genau diese URL verarbeitet ... @PostMapping("/saveTier")
+    -->
+
 </form>
 
 </body>
